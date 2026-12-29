@@ -5,7 +5,7 @@ cask "hubbound-cli" do
   name "hubbound-cli"
   desc "Hubbound CLI (user-owned, no background service)."
   homepage "https://hubbound.net"
-  version "0.31.32"
+  version "0.31.33"
 
   livecheck do
     skip "Auto-generated on release."
@@ -16,18 +16,18 @@ cask "hubbound-cli" do
   on_macos do
     on_arm do
       url "https://github.com/hubbound/hubbound/releases/download/v#{version}/hubbound-cli_darwin_arm64.tar.gz"
-      sha256 "fbebbbd063cd7d5fc086340ec2aee688e55cd7bea409ffd531d302d79335c2df"
+      sha256 "149b8a7a7a74e2e796bb847605cc899de41ef11324d87d9502c917e8b5c8f213"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/hubbound/hubbound/releases/download/v#{version}/hubbound-cli_linux_amd64.tar.gz"
-      sha256 "4d7abf39e7624a19c44fbc96aa66b7cee0fa9826096b6641f4e20185c8fab93d"
+      sha256 "a0c709b8a6e1a77b87c2e4a1dd2b60bb22581fbd0e7c0fbc652f9fccb65132db"
     end
     on_arm do
       url "https://github.com/hubbound/hubbound/releases/download/v#{version}/hubbound-cli_linux_arm64.tar.gz"
-      sha256 "ab215049ac23f4ef628957b7d046588f3ab025bb7cfdcbf4488c67ca5535489a"
+      sha256 "8a8bb62ba2fd11bafc7087c7a4f45f26dedd20a77ea7a7579f311c77e61319e8"
     end
   end
 

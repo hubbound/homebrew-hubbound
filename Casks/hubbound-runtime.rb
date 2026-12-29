@@ -4,11 +4,11 @@
 cask "hubbound-runtime" do
   depends_on arch: :arm64
 
-  version "0.31.32"
-  sha256 "d47f6abcf150352f016cc209e058dc96af04358f2b626f7324a2c33edad4ee9a"
+  version "0.31.33"
+  sha256 "32222ba37483ea394634f78f10b6d3369ca2943b447a7fe2664f15d7b18f43fc"
 
   on_macos do
-    url "https://github.com/hubbound/hubbound/releases/download/v0.31.32/HubBound-Runtime-arm64.pkg"
+    url "https://github.com/hubbound/hubbound/releases/download/v0.31.33/HubBound-Runtime-arm64.pkg"
   end
 
   name "HubBound Runtime"
